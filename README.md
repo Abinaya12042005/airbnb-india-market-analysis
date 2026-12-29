@@ -25,8 +25,11 @@ Revenue, ADR, Occupancy %, Cancellation Rate %, Revenue per Listing, Revenue YoY
 2. Price Trends
 3. Profitable Locations
 4. Booking Patterns
+![Market Overview](screenshots/page1_market_overview.png)
+![Price Trends](screenshots/page2_price_trends.png)
+![Profitable Locations](screenshots/page3_profitable_locations.png)
+![Booking Patterns](screenshots/page4_booking_patterns.png)
 
-(add the 4 screenshots here)
 
 ## Key Insights
 - Revenue (completed bookings): Rs 2.03bn; Goa (Rs 407M) and Mumbai (Rs 391M) lead, followed by Bengaluru and Delhi
