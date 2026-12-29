@@ -21,13 +21,13 @@ Star schema: Fact_Bookings, Dim_Listing, Dim_Date (DAX calendar). Active relatio
 Revenue, ADR, Occupancy %, Cancellation Rate %, Revenue per Listing, Revenue YoY %, Superhost Price Premium %, Weekend Booking Share %, Profitability Score, Bookings by Booking Date
 
 ## Dashboard Pages
-1. Market Overview
-2. Price Trends
-3. Profitable Locations
-4. Booking Patterns
+###Market Overview
 ![Market Overview](page1_market_overview.png)
+### Price Trends
 ![Price Trends](page2_price_trends.png)
+###Profitable Locations
 ![Profitable Locations](page3_profitable_locations.png)
+###Booking Patterns
 ![Booking Patterns](page4_booking_patterns.png)
 
 
